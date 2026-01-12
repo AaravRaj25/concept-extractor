@@ -1,0 +1,98 @@
+{
+    "fiscal policy": [
+        "Government Spending",
+        "Tax",
+        "Subsidy",
+        "Budget Deficit"
+    ],
+    "digital economy": ["Digital Currency", "E-commerce", "Fintech"],
+    "financial markets": ["Stock Market", "Bond Market", "Forex Market"],
+    "CSR": ["Corporate Social Responsibility"],
+    "agriculture": ["Minimum Support Price"],
+    "foreign trade": ["Exports", "Imports", "Trade Balance"],
+    "financial inclusion": ["Financial Literacy", "Microfinance", "Banking"],
+    "securitization": ["InvIT", "securitization", "financial assets"],
+    "intangible assets": ["brand", "intellectual property", "mailing list"],
+    "gdp": ["Macroeconomics", "National Income Accounting"],
+    "inflation": ["Inflation", "Monetary Policy"],
+    "fiscal deficit": ["Fiscal Policy", "Government Budget"],
+    "monetary policy": ["Monetary Policy", "Central Banking"],
+    "supply demand": ["Supply and Demand", "Market Economics"],
+    "adam smith": ["Classical Economics", "Economic Thought"],
+    "keynesian": ["Keynesian Economics", "Economic Theory"],
+    "demand curve": ["Consumer Behavior", "Microeconomics"],
+    "budget": ["Fiscal Policy", "Government Budget"],
+    "national income": ["National Income Accounting"],
+    "poverty line": ["Development Economics", "Poverty"],
+    "capital market": ["Financial Markets", "Investment"],
+    "credit line": ["Banking", "Lending Instruments"],
+    "syndicated loan": ["Banking", "Syndicated Loan"],
+    "non-banking financial companies": [
+        "Financial Institutions",
+        "Non-Banking Financial Companies (NBFCs)"
+    ],
+    "foreign institutional investors": [
+        "Financial Markets",
+        "Foreign Institutional Investors (FIIs)"
+    ],
+    "priority sector": ["Banking", "Priority Sector Lending"],
+    "supply and demand": ["Microeconomics", "Supply and Demand"],
+    "elasticity": ["Microeconomics", "Price Elasticity"],
+    "balance of payments": ["International Economics", "Balance of Payments"],
+    "production-linked incentive": [
+        "Industrial Policy",
+        "Production-linked Incentive Scheme"
+    ],
+    "minimum support price": ["Agricultural Economics"],
+    "micro small medium enterprises": [
+        "Industrial Policy",
+        "Micro, Small and Medium Enterprises (MSME)"
+    ],
+    "digital currency": ["Digital Economy", "Digital Currency"],
+    "corporate social responsibility": [
+        "Corporate Governance",
+        "Corporate Social Responsibility (CSR)"
+    ],
+    "taxation": ["Public Finance", "Taxation"],
+    "insurance companies": [
+        "Financial Market Participants",
+        "Insurance Companies"
+    ],
+    "pension funds": ["Financial Market Participants", "Pension Funds"],
+    "retail investors": ["Financial Market Participants", "Retail Investors"],
+    "inflation targeting": ["Monetary Policy", "Inflation Targeting"],
+    "government bond market": ["Capital Markets", "Government Bond Market"],
+    "call money market": ["Money Market", "Call Money Market"],
+    "small farmer large field": [
+        "Agricultural Economics",
+        "Farmers' Cooperatives and Contract Farming"
+    ],
+    "investments": ["Economics", "Investment Types", "Intangible Investments"],
+    "exchange-traded funds": ["Financial Instruments", "ETFs"],
+    "currency swap": ["Financial Instruments", "Currency Swaps"],
+    "storage of agricultural produce": [
+        "Agricultural Sector",
+        "Secondary Sector"
+    ],
+    "dairy farm": ["Primary Sector", "Agriculture"],
+    "mineral exploration": ["Tertiary Sector", "Service Sector"],
+    "weaving cloth": ["Secondary Sector", "Manufacturing"],
+    "farmer’s plough": ["Physical Capital", "Working Capital"],
+    "computer": ["Fixed Capital", "Technology"],
+    "yarn used by the weaver": ["Fixed Capital", "Raw Materials"],
+    "petrol": ["Working Capital", "Operational Costs"],
+    "reserve bank of india": ["Central Banking", "Regulatory Authority"],
+    "minimum capital requirement": [
+        "Banking Regulations",
+        "Capital Requirements"
+    ],
+    "wholly owned banking subsidiaries": ["Foreign Banks", "Banking Structure"],
+    "board members": ["Corporate Governance", "Banking Regulations"],
+    "collateral borrowing and lending obligations": [
+        "Money Market",
+        "Financial Instruments"
+    ],
+
+    "sterilization": ["Monetary Policy", "Central Banking Operations"],
+    "open market operations": ["Monetary Policy", "Liquidity Management"]
+}
